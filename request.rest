@@ -1,0 +1,144 @@
+GET http://localhost:8080/siswa
+
+###
+DELETE http://localhost:8080/siswa/delete/3
+
+###
+POST http://localhost:8080/siswa/store
+Content-Type: application/json
+
+{
+  "nis": "1122334455",
+  "nama_lengkap": "Riski Wahyu",
+  "jenis_kelamin": "L",
+  "tanggal_lahir": "2008-06-14",
+  "alamat": "Jl. Merdeka No. 123",
+  "kelas": "8A"
+}
+
+###
+PUT http://localhost:8080/siswa/1
+Content-Type: application/json
+
+{
+  "nis": "1122334455",
+  "nama_lengkap": "Muhammad Arya Fadli",
+  "jenis_kelamin": "L",
+  "tanggal_lahir": "2006-03-26",
+  "alamat": "Bandar Lampung",
+  "kelas": "9A"
+}
+
+###
+PATCH http://localhost:8080/siswa/1
+Content-Type: application/json
+
+{
+  "nama_lengkap": "Muhammad Arya Fadlii"
+}
+
+###
+POST http://localhost:8080/nilai/store
+Content-Type: application/json
+
+{
+  "id_siswa": 1,
+  "mata_pelajaran": "IPS",
+  "nilai": 85,
+  "semester": "Ganjil",
+  "tahun_ajaran": "2024"
+}
+
+### Nilai
+GET http://localhost:8080/nilai
+
+###
+PUT http://localhost:8080/nilai/1
+Content-Type: application/json
+
+{
+  "id_siswa": 1,
+  "mata_pelajaran": "Bahasa Indonesia",
+  "nilai": 90,
+  "semester": "Ganjil",
+  "tahun_ajaran": "2024/2025"
+}
+
+###
+DELETE http://localhost:8080/nilai/delete/3
+
+###
+POST http://localhost:8080/register
+Content-Type: application/json
+
+{
+  "nis": "11223344",
+  "username": "andi123",
+  "password": "passwordku"
+}
+
+###
+GET http://localhost:8080/ekskul
+
+###
+POST http://localhost:8080/ekskul/store
+Content-Type: application/json
+
+{
+  "nama_ekskul": "Badminton",
+  "pembina": "Riko"
+}
+
+###
+PUT http://localhost:8080/ekskul/1
+Content-Type: application/json
+
+{
+  "nama_ekskul": "Badminton",
+  "pembina": "Muhammad Arya Fadli"
+}
+###
+POST http://localhost:8080/ekskul/assign
+Content-Type: application/json
+
+{
+  "id_siswa": 1,
+  "id_ekskul": 2
+}
+
+###
+GET http://localhost:8080/login
+
+###
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "username": "superadmin",
+  "password": "superadmin"
+}
+
+###
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "username": "superadmin",
+  "password": "superadmin"
+}
+
+###
+GET http://localhost:8080/absensi
+###
+POST http://localhost:8080/absensi/store
+Content-Type: application/json
+
+{
+  "id_siswa": 1,
+  "tanggal": "2025-05-25",
+  "status": "Hadir"
+}
+
+
+###
+GET http://localhost:8080/logout
